@@ -1,7 +1,6 @@
 - **[Home](https://github.com/sasserism/iw4-cine-mod/wiki)**
 - **General**
     - [Prerequired & Installation](https://github.com/sasserism/iw4-cine-mod/wiki/Prerequired-&-Installation)
-    - [Getting Started](https://github.com/sasseries/mw2-cinematic-mod/wiki)
 - **Basic commands**
     - [Bots](https://github.com/sasseries/mw2-cinematic-mod/wiki)
     - [Environement](https://github.com/sasseries/mw2-cinematic-mod/wiki)
