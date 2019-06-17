@@ -6,3 +6,9 @@ I always recommend IW4x (personnal preference), but some people might want to us
 **THERE IS NO BETTER CLIENT FOR THIS MOD.** Any MW2 client that you will find today will do the job just fine.
 
 > **Note :** This wiki will not cover client installation. You will have to figure this out by yourself.
+
+## Installation
+
+Simply download the mod through [this link](https://github.com/sasserism/iw4-cine-mod/releases). Scroll down and click on "Source code (zip)" as shown in the screenshot.
+
+![Screenshot](https://i.gyazo.com/2cca80421f52c8ea1c506edf218a32ed.png)
