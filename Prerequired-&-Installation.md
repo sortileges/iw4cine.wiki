@@ -9,6 +9,8 @@ I always recommend IW4x (personnal preference), but some people might want to us
 
 ## Installation
 
-Simply download the mod through [this link](https://github.com/sasserism/iw4-cine-mod/releases). Scroll down and click on "Source code (zip)" as shown in the screenshot.
+Simply download the mod through [this link](https://github.com/sasserism/iw4-cine-mod/releases). Scroll down and click on "Source code (zip)" as shown in the screenshot just below.
 
 ![Screenshot](https://i.gyazo.com/2cca80421f52c8ea1c506edf218a32ed.png)
+
+Once the mod downloaded, open the ZIP file and drag the "Cinematic Mod" folder into your `C:/.../YourMW2Install/mods` folder. If the `mods` folder doesn't exist, create it.
