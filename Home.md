@@ -1,15 +1,3 @@
-- **[Home](https://github.com/sasseries/mw2-cinematic-mod/wiki)**
-- **General**
-    - [Prerequired](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-    - [Installation](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-    - [Getting Started](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-- **Basic commands**
-    - [Bots](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-    - [Environement](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-    - [Misc](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-- **Cameras**
-    - [Camera commands](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-- **Actors**
-    - [Basic understanding](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-    - [Commands](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-- **Other**
+## Welcome to the Cinematic mod wiki
+
+Please use the sidebar on the right to navigate between pages and find what you'd like to know
