@@ -1,7 +1,6 @@
 - **[Home](https://github.com/sasseries/mw2-cinematic-mod/wiki)**
 - **General**
-    - [Prerequired](https://github.com/sasseries/mw2-cinematic-mod/wiki)
-    - [Installation](https://github.com/sasseries/mw2-cinematic-mod/wiki)
+    - [Prerequired & Installation](https://github.com/sasseries/mw2-cinematic-mod/wiki)
     - [Getting Started](https://github.com/sasseries/mw2-cinematic-mod/wiki)
 - **Basic commands**
     - [Bots](https://github.com/sasseries/mw2-cinematic-mod/wiki)
