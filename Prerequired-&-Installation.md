@@ -17,4 +17,4 @@ Once the mod downloaded, open the ZIP file and drag the "Cinematic Mod" folder i
 
 Once this is done open your game, then click on the "Mods" tab. "Cinematic Mod" should appear in the list; double-click on it to restart your game with the mod on.
 
-![Screenshot](https://gyazo.com/76f56263d5f84a2490384a8c2850e0c6)
+![Screenshot](https://i.gyazo.com/76f56263d5f84a2490384a8c2850e0c6.png)
