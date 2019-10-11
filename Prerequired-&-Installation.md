@@ -13,7 +13,14 @@ Simply download the mod through [this link](https://github.com/sasserism/iw4-cin
 
 ![Screenshot](https://i.gyazo.com/2cca80421f52c8ea1c506edf218a32ed.png)
 
-Once the mod downloaded, open the ZIP file and drag the "Cinematic Mod" folder into your `C:/.../YourMW2Install/mods` folder. If the `mods` folder doesn't exist, create it.  
+Once the mod downloaded, open the ZIP file and drag the "Cinematic Mod" folder into your `MW2/mods` folder. If the `mods` folder doesn't exist, create it.
+
+```text
+C:/
+└── .../
+    └── MW2/
+        └── mods
+```
 
 Once this is done open your game, then click on the "Mods" tab. "Cinematic Mod" should appear in the list; double-click on it to restart your game with the mod on.
 
